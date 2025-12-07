@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="sv">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mercedes-Benz CLS C219 – AMG Heritage</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    
+    <header class="hero">
+      <div class="hero-img" style="background-image: url('OIP3.jpg')"></div>
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <h1>Mercedes-Benz CLS (C219)</h1>
+        <p>Banbrytande design. Ikonisk prestanda. AMG-tradition.</p>
+        <a href="#intro" class="cta-btn">Utforska mer</a> 
+      </div>
+    </header>
+
+    <nav class="navbar">
+      <div class="nav-logo">Mercedes-Benz</div>
+      <div class="nav-links">
+        <a href="#intro">Historik</a>
+        <a href="#gen1">Generation</a>
+        <a href="#cls55">CLS 55 AMG</a>
+        <a href="#cls63">CLS 63 AMG</a>
+        <a href="#gallery">Galleri</a>
+      </div>
+    </nav>
+
+   
+    <section id="intro" class="section fade-in">
+      <h2 class="section-title">En ny era av design</h2>
+      <p class="section-text">
+        När Mercedes-Benz presenterade CLS C219 2004 förändrades premiumvärlden
+        för alltid. En fyrdörrars coupé – sportighet, lyx och teknik i en unik
+        form.
+      </p>
+    </section>
+
+   
+    <section id="gen1" class="section fade-in">
+      <h2 class="section-title">Första generationen (2004–2010)</h2>
+      <div class="image-wide">
+        <img src="oip5.jpg" alt="CLS C219 standard" />
+      </div>
+      <div class="spec-grid">
+        <div class="spec-box">
+          <h3>Kaross</h3>
+          <p>4-dörrars coupé – nytt segment</p>
+        </div>
+        <div class="spec-box">
+          <h3>Plattform</h3>
+          <p>Delad med W211 E-klass</p>
+        </div>
+        <div class="spec-box">
+          <h3>Motorutbud</h3>
+          <p>V6, V8, AMG Kompressor, AMG 6.2</p>
+        </div>
+        <div class="spec-box">
+          <h3>Design</h3>
+          <p>Sänkt taklinje, elegant siluett</p>
+        </div>
+      </div>
+    </section>
+
+    
+    <section id="cls55" class="section fade-in dark-section">
+      <h2 class="section-title">CLS 55 AMG – M113K Era</h2>
+      <div class="image-wide">
+        <img src="vat.jpg" alt="CLS 55 AMG" />
+      </div>
+      <p class="section-text">
+        CLS 55 AMG är utrustad med den legendariska kompressormatade
+        M113K-motorn.
+      </p>
+      <div class="spec-table">
+        <div><span>Motor:</span> 5.4L V8 Kompressor (M113K)</div>
+        <div><span>Effekt:</span> 476 hk</div>
+        <div><span>Vridmoment:</span> 700 Nm</div>
+        <div><span>0–100 km/h:</span> 4.7 sek</div>
+        <div><span>Växellåda:</span> 5-stegs AMG Speedshift</div>
+      </div>
+    </section>
+
+    
+    <section id="cls63" class="section fade-in">
+      <h2 class="section-title">CLS 63 AMG – M156 Mästerverket</h2>
+      <div class="image-wide">
+        <img src="OIP3.jpg" alt="CLS 63 AMG" />
+      </div>
+      <p class="section-text">
+        CLS 63 AMG introducerade AMGs egenutvecklade M156 V8.
+      </p>
+      <div class="spec-table">
+        <div><span>Motor:</span> 6.2L V8 (M156)</div>
+        <div><span>Effekt:</span> 514 hk</div>
+        <div><span>Vridmoment:</span> 630 Nm</div>
+        <div><span>0–100 km/h:</span> 4.5 sek</div>
+        <div><span>Växellåda:</span> 7-stegs AMG Speedshift</div>
+      </div>
+    </section>
+
+    
+    <section id="gallery" class="section fade-in">
+      <h2 class="section-title">Galleri</h2>
+      <div class="gallery">
+      
+        
+        <img src="OIP3.jpg" alt="CLS 55 AMG front" />
+        <img src="OIP 4.jpg" alt="CLS 55 AMG front" />
+        <img src="oip5.jpg" alt="CLS 55 AMG front" />
+        
+        
+
+        
+         
+    </section>
+
+    <footer>© 2025 – Mercedes-Benz CLS C219 – Premium Fakta & Historia</footer>
+
+    <script>
+      const fadeItems = document.querySelectorAll(".fade-in");
+      const obs = new IntersectionObserver((entries) => {
+        entries.forEach((e) => {
+          if (e.isIntersecting) e.target.classList.add("visible");
+        });
+      });
+      fadeItems.forEach((i) => obs.observe(i));
+    </script>
+  </body>
+</html>
